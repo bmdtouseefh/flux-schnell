@@ -1,0 +1,15 @@
+# uv add fastapi uvicorn torch torchvision diffusers transformers accelerate pillow protobuf sentencepiece
+# fastapi[standard]
+
+
+
+
+# uv add  diffusers transformers accelerate protobuf  sentencepiece
+# sentencepiece
+# fastapi[standard]
+
+diffusers 
+transformers 
+accelerate 
+protobuf  
+sentencepiece
